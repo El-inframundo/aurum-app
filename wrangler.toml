@@ -1,0 +1,17 @@
+name = "aurum-app"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[assets]
+directory = "./aurum-site"
+binding = "ASSETS"
+not_found_handling = "none"
+
+[vars]
+APP_URL = "https://aurum-app.vidpulse.workers.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aurum-db"
+database_id = "a904414e-a972-4fb4-8790-5dada9bebe50"
